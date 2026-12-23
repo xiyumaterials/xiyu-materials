@@ -1,0 +1,117 @@
+# 细雨资料 · Xiyu Materials
+
+[中文](#中文) | [English](#english)
+
+## 中文
+
+### 关于细雨资料
+
+细雨资料是一套以现代汉语呈现的意识探索资料，内容涉及意识的本质、实相的形成、自我的多重面向，以及个体生命与日常生活中的实践与探索。
+
+自2020年以来，经过持续创作、整理、编译与出版，已形成百余册电子书及相关数字馆藏。细雨资料长期向公众免费开放，并持续进行版本修订与维护。
+
+### 独立资源包
+
+除了便于阅读的 PDF、EPUB、HTML 电子书，我们还制作了独立资源包。每册包含可直接读取的正文、保留的配图、书目信息、使用与权利说明，以及文件校验信息。
+
+您可以单独获取一册，也可以保存整库。解压后先打开其中的「00-请先阅读.txt」。不需要掌握编程技术，也不依赖指定的阅读软件或人工智能工具。
+
+### 可以做些什么？
+
+您可以将资料收入自己的书库，也可以借助人工智能及其他工具：
+
+- 建立个人知识库和索引；
+- 围绕自己感兴趣的问题开展专题学习；
+- 制作适合自己的阅读工具；
+- 创作文章、图像、音视频及其他作品；
+- 尝试跨语言阅读与翻译；
+- 建设属于自己的数字馆藏；
+- ……
+
+也可以只是保存一份，留待将来使用。
+
+独立资源包是现有细雨资料电子书的另一种数字呈现形式。资源包的制作与发布本身不改变原作品的权利归属及既有许可条件。
+
+具体使用范围见随包权利说明。
+
+### 获取资料与版本维护
+
+资源可按单册或整库快照提供。单册随原书修订更新；整库快照标明日期与版本，保留其发布时的内容。不必等待所有书册完成修订。
+
+- [细雨资料导航索引](https://xiyu.love)
+- [细雨社电子书库](https://xiyushe.org)
+
+各发布渠道、独立资源索引与下载地址将在准备完成后陆续公布。
+
+### 创造的自由
+
+这一系列文章介绍独立资源包背后的想法、做法和可能性。
+
+1. 让种子随风而去
+2. 从电子书到独立资源包
+3. 从自己出发
+4. 让技术回到普通人的手里
+5. 拿到种子以后，可以做些什么？
+6. 创造的蓝海
+
+我们提供资料、工具和便利，也尊重每个人选择自己的工具、学习路径和创造方式的自由。
+
+独立保存，自主维护，自由阅读，自由分享，自由创造。
+
+---
+
+## English
+
+### About Xiyu Materials
+
+Xiyu Materials is a Chinese-language collection exploring the nature of consciousness, the formation of reality, the multidimensional self, and the practical exploration of these ideas in individual life and everyday experience.
+
+Since 2020, the collection has grown through sustained creative, editorial, translation and publishing work to encompass more than one hundred ebooks and related digital archives. Xiyu Materials is freely accessible to the public and continues to be revised and maintained.
+
+### Independent resource packages
+
+Alongside PDF, EPUB and HTML editions designed for reading, we have created independent resource packages. Each package contains readily accessible text, retained illustrations, bibliographic information, usage and rights notes, and file integrity information.
+
+You may obtain individual volumes or preserve a complete collection. After extracting a package, begin with the file named “00-请先阅读.txt” (Read Me First). No programming knowledge, particular reading software or AI tool is required.
+
+### What can you do with them?
+
+You may add these resources to your own library or use AI and other tools to:
+
+- Build a personal knowledge base and indexes.
+- Explore topics and questions that interest you.
+- Create reading tools suited to your own needs.
+- Develop articles, images, audio, video and other creative works.
+- Explore reading and translation across languages.
+- Build your own digital archive.
+- …
+
+Or simply keep a copy for the future.
+
+The independent resource packages are another digital format of the existing Xiyu Materials ebooks. Creating and distributing these packages does not in itself change the ownership of rights in the original works or their existing licensing terms.
+
+Please refer to the rights notice included in each package for the applicable terms of use.
+
+### Access and version maintenance
+
+Resources may be provided as individual volumes or dated snapshots of the complete collection. Individual packages are updated as their corresponding books are revised; each complete snapshot preserves the collection as it stood at the time of release. There is no need to wait until every revision is complete.
+
+- [Xiyu Materials Directory](https://xiyu.love)
+- [Xiyushe Ebook Library](https://xiyushe.org)
+
+Distribution channels, independent indexes and download links will be announced as they become available.
+
+### Freedom to Create
+
+This six-part series explores the ideas, methods and possibilities behind the independent resource packages.
+
+1. Let the Seeds Travel with the Wind
+2. From Ebooks to Independent Resource Packages
+3. Begin with Yourself
+4. Bringing Technology Back into the Hands of Everyday People
+5. What Can You Do with a Seed?
+6. An Ocean of Creative Possibilities
+
+We provide resources, tools and practical support while respecting everyone's freedom to choose their own tools, learning paths and ways of creating.
+
+Preserve independently. Maintain autonomously. Read freely. Share freely. Create freely.
