@@ -10,20 +10,9 @@
 
 自2020年以来，经过持续创作、整理、编译与出版，已形成百余册电子书及相关数字馆藏。细雨资料长期向公众免费开放，并持续进行版本修订与维护。
 
-### 创造的自由 · Freedom to Create
-
-关于细雨资料独立资源包的建设理念、设计思路与使用方式。
-
-- [第一篇：让种子随风而去](创造的自由/01-让种子随风而去.md)
-- [第二篇：从电子书到独立资源包](创造的自由/02-从电子书到独立资源包.md)
-- [第三篇：从自己出发](创造的自由/03-从自己出发.md)
-- [第四篇：让技术回到普通人的手里](创造的自由/04-让技术回到普通人的手里.md)
-- [第五篇：拿到种子以后，可以做些什么？](创造的自由/05-拿到种子以后，可以做些什么.md)
-- [第六篇：创造的蓝海](创造的自由/06-创造的蓝海.md)
-
 ### 独立资源包
 
-除了便于阅读的 PDF、EPUB、HTML 电子书，我们还制作了独立资源包。每册包含可直接读取的正文、保留的配图、书目信息、使用与权利说明，以及文件校验信息。
+除了便于阅读的 PDF、EPUB、HTML 电子书，我们还制作了独立资源包。每册包含可直接读取的正文、配图、书目信息、使用与权利说明，以及文件校验信息。
 
 您可以单独获取一册，也可以保存整库。解压后先打开其中的「00-请先阅读.txt」。不需要掌握编程技术，也不依赖指定的阅读软件或人工智能工具。
 
@@ -54,20 +43,20 @@
 
 各发布渠道、独立资源索引与下载地址将在准备完成后陆续公布。
 
-### 创造的自由
+### 创造的自由 · Freedom to Create
 
-这一系列文章介绍独立资源包背后的想法、做法和可能性。
+关于细雨资料独立资源包的建设理念、设计思路与使用方式。
 
-1. 让种子随风而去
-2. 从电子书到独立资源包
-3. 从自己出发
-4. 让技术回到普通人的手里
-5. 拿到种子以后，可以做些什么？
-6. 创造的蓝海
+1. [让种子随风而去](创造的自由/01-让种子随风而去.md)
+2. [从电子书到独立资源包](创造的自由/02-从电子书到独立资源包.md)
+3. [从自己出发](创造的自由/03-从自己出发.md)
+4. [让技术回到普通人的手里](创造的自由/04-让技术回到普通人的手里.md)
+5. [拿到种子以后，可以做些什么？](创造的自由/05-拿到种子以后，可以做些什么.md)
+6. [创造的蓝海](创造的自由/06-创造的蓝海.md)
 
 我们提供资料、工具和便利，也尊重每个人选择自己的工具、学习路径和创造方式的自由。
 
-独立保存，自主维护，自由阅读，自由分享，自由创造。
+自由获取，独立保存，自主使用，自由分享，自由创造。
 
 ---
 
@@ -81,7 +70,7 @@ Since 2020, the collection has grown through sustained creative, editorial, tran
 
 ### Independent resource packages
 
-Alongside PDF, EPUB and HTML editions designed for reading, we have created independent resource packages. Each package contains readily accessible text, retained illustrations, bibliographic information, usage and rights notes, and file integrity information.
+Alongside PDF, EPUB and HTML editions designed for reading, we have created independent resource packages. Each package contains readily accessible text, illustrations, bibliographic information, usage and rights notes, and file integrity information.
 
 You may obtain individual volumes or preserve a complete collection. After extracting a package, begin with the file named “00-请先阅读.txt” (Read Me First). No programming knowledge, particular reading software or AI tool is required.
 
@@ -114,15 +103,15 @@ Distribution channels, independent indexes and download links will be announced 
 
 ### Freedom to Create
 
-This six-part series explores the ideas, methods and possibilities behind the independent resource packages.
+This six-part series explores the ideas, methods and possibilities behind the independent resource packages. The articles are currently available in Chinese.
 
-1. Let the Seeds Travel with the Wind
-2. From Ebooks to Independent Resource Packages
-3. Begin with Yourself
-4. Bringing Technology Back into the Hands of Everyday People
-5. What Can You Do with a Seed?
-6. An Ocean of Creative Possibilities
+1. [Let the Seeds Travel with the Wind](创造的自由/01-让种子随风而去.md)
+2. [From Ebooks to Independent Resource Packages](创造的自由/02-从电子书到独立资源包.md)
+3. [Begin with Yourself](创造的自由/03-从自己出发.md)
+4. [Bringing Technology Back into the Hands of Everyday People](创造的自由/04-让技术回到普通人的手里.md)
+5. [What Can You Do with a Seed?](创造的自由/05-拿到种子以后，可以做些什么.md)
+6. [An Ocean of Creative Possibilities](创造的自由/06-创造的蓝海.md)
 
 We provide resources, tools and practical support while respecting everyone's freedom to choose their own tools, learning paths and ways of creating.
 
-Preserve independently. Maintain autonomously. Read freely. Share freely. Create freely.
+Access freely. Preserve independently. Use autonomously. Share freely. Create freely.
