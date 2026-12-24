@@ -1,5 +1,14 @@
 # 细雨资料 · Xiyu Materials
 
+## 下载资料 · Downloads
+
+**[整库下载 · Complete collection (1.18 GB)](https://github.com/xiyumaterials/xiyu-materials/releases/download/v2026-12-23/Xiyu-Materials-Complete-v2026-12-23.zip)**　|　**[106 册单册下载 · Individual ZIPs](https://github.com/xiyumaterials/xiyu-materials/releases/tag/v2026-12-23)**
+
+[离线检索 · Offline index](https://raw.githubusercontent.com/xiyumaterials/xiyu-materials/main/D-07/v2026-12-23/index.html) · [使用说明 · Guide](D-07/v2026-12-23/README.md) · [校验清单 · SHA-256](https://raw.githubusercontent.com/xiyumaterials/xiyu-materials/main/D-07/v2026-12-23/SHA256SUMS.txt) · [全部索引文件 · All index files](D-07/v2026-12-23/)
+
+将离线索引链接另存为 `index.html`，用浏览器打开即可查找书名、选择系列并下载单册。  
+Save the offline index link as `index.html` and open it in your browser to search by title, filter by series and download individual books.
+
 [中文](#中文) | [English](#english)
 
 ## 中文
